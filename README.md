@@ -1,4 +1,4 @@
-## Tugas Algoritma
+## Tugas Algoritma dan Pemrograman Dasar (Logika Percabangan)
 ## Anggota Kelompok
    1. Andi Sitti Mandiara Kadu
    2. Dwisandthy Rosina
